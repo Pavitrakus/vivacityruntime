@@ -8,7 +8,7 @@ import { Brand } from '@/components/brand';
 const links = [
   ['/research', 'Research'],
   ['/docs', 'Product guide'],
-  ['/early-access', 'Work with us'],
+  ['/work-with-us', 'Work with us'],
 ] as const;
 export function SiteHeader() {
   const pathname = usePathname();

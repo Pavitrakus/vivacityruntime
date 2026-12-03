@@ -21,21 +21,21 @@ export const metadata: Metadata = {
     template: '%s | Vivacity',
   },
   description:
-    'Vivacity is building virtual labs for AI agents to test physical hypotheses, beginning with industrial robotics.',
+    'Vivacity is a virtual workspace for controlled experiments in physical systems, starting with robotics.',
   openGraph: {
     type: 'website',
     title: 'Vivacity | Virtual labs for physical experiments',
     description:
-      'Vivacity is building virtual labs for AI agents to test physical hypotheses, beginning with industrial robotics.',
+      'Vivacity is a virtual workspace for controlled experiments in physical systems, starting with robotics.',
     images: [
-      { url: '/og.png', width: 1200, height: 630, alt: 'Vivacity research.' },
+      { url: '/og.png', width: 1200, height: 630, alt: 'Vivacity virtual lab.' },
     ],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Vivacity | Virtual labs for physical experiments',
     description:
-      'Vivacity is building virtual labs for AI agents to test physical hypotheses, beginning with industrial robotics.',
+      'Vivacity is a virtual workspace for controlled experiments in physical systems, starting with robotics.',
     images: ['/og.png'],
   },
 };

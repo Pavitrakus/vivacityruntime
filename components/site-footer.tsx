@@ -22,8 +22,8 @@ export function SiteFooter() {
             <Link prefetch={false} href="/docs">
               Product guide
             </Link>
-            <Link prefetch={false} href="/early-access">
-              Early access
+            <Link prefetch={false} href="/work-with-us">
+              Work with us
             </Link>
             <Link prefetch={false} href="/schedule">
               Talk to us

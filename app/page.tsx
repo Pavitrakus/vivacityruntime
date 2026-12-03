@@ -26,8 +26,8 @@ export default function Home() {
             Physical questions.
           </h1>
           <p>
-            We’re building virtual labs where AI agents can run controlled
-            experiments in physical systems.
+            Vivacity gives teams a virtual workspace to run controlled
+            experiments in physical systems, starting with robotics.
           </p>
         </div>
         <a
@@ -64,9 +64,8 @@ export default function Home() {
             Constrain the model.
           </h2>
           <p>
-            An agent needs to decide what to test and how to interpret the
-            result. We study both: searching for informative interventions and
-            using observations to constrain a physical model.
+            Configure a task, change one condition, and compare what happens.
+            Each trial connects an intervention to the observations it produces.
           </p>
         </div>
         <ExperimentExplorer />
@@ -85,17 +84,16 @@ export default function Home() {
             “what if?”
           </h2>
           <p>
-            Physical reasoning needs somewhere to meet consequences. Vivacity is
-            developing an experimental workflow around simulation: establish a
-            starting state, change a condition, run the trial, and examine the
-            result.
+            Physical reasoning needs somewhere to meet consequences. In
+            Vivacity, teams establish a starting state, change a condition,
+            run a trial, and inspect the result.
           </p>
           <p>
-            The goal is a useful loop between hypotheses and evidence—with the
-            conditions of each experiment kept explicit.
+            Keep the conditions of each experiment visible so the next trial
+            starts from evidence, not guesswork.
           </p>
           <Link prefetch={false} href="/docs" className="cinema-link">
-            Explore the approach <ArrowUpRight size={18} />
+            Explore the product guide <ArrowUpRight size={18} />
           </Link>
         </div>
       </section>
@@ -143,12 +141,12 @@ export default function Home() {
             control, and failures we can observe.
           </p>
           <p>
-            Our early workspace is a bounded robotics demonstration. The arm
-            beside you is a live, kinematic pick-and-place visualization. Select
-            it to explore the workspace.
+            The Vivacity workspace lets teams configure robotics tasks, vary
+            physical conditions, run trials, and inspect measurements. Select
+            the interactive arm to open it.
           </p>
           <Link prefetch={false} href="/docs#limits" className="cinema-link">
-            What’s available today <ArrowUpRight size={18} />
+            See how it works <ArrowUpRight size={18} />
           </Link>
         </div>
         <LazyPanda />
@@ -161,9 +159,10 @@ export default function Home() {
             Stronger evidence.
           </h2>
           <p>
-            We are working toward agents that do more than predict an outcome.
-            They should choose useful tests, learn from disagreement, and
-            preserve enough context for another engineer to check the result.
+            The product makes trials easier to configure and compare. Our
+            research asks how agents can choose informative tests, learn from
+            disagreement, and preserve enough context for another engineer to
+            check the result.
           </p>
         </div>
         <div className="agenda-lines">
@@ -202,8 +201,8 @@ export default function Home() {
         </h2>
         <div>
           <p>
-            Have a robotics task with a failure you need to understand? Help
-            shape the tools around a real engineering question.
+            Bring a robotics task, test the conditions that matter, and see
+            what the evidence says. We’d like to work with your team.
           </p>
           <Link prefetch={false} href="/schedule" className="cinema-pill">
             Talk to us <ArrowUpRight size={18} />

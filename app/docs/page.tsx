@@ -15,8 +15,8 @@ import {
 } from '@/components/ui/sidebar';
 
 export const metadata: Metadata = {
-  title: 'Docs',
-  description: 'A public guide to the ideas and current scope of Vivacity.',
+  title: 'Product guide',
+  description: 'How teams use the Vivacity workspace to configure, run, and compare robotics experiments.',
 };
 
 const items = [
@@ -26,7 +26,7 @@ const items = [
   ['actions', 'Actions'],
   ['observations', 'Observations'],
   ['execution', 'Execution'],
-  ['limits', 'Status and limits'],
+  ['limits', 'In the workspace'],
 ];
 
 export default function DocsPage() {
@@ -35,10 +35,10 @@ export default function DocsPage() {
       <SiteHeader />
       <div className="docs-heading">
         <p className="section-index">Product guide</p>
-        <h1>Working concepts.</h1>
+        <h1>Make the experiment explicit.</h1>
         <p>
-          A practical overview of the ideas shaping Vivacity. This is not final
-          API documentation.
+          Configure a robotics task, change the conditions, run a trial, and
+          inspect the measurements in the Vivacity workspace.
         </p>
       </div>
       <SidebarProvider
@@ -65,8 +65,8 @@ export default function DocsPage() {
             </SidebarGroup>
             <div className="docs-side-note">
               <p>
-                An early robotics workspace, with a broader experimentation
-                system in development.
+                Start with a robotics task. Keep the conditions and the result
+                in view as you compare trials.
               </p>
             </div>
           </SidebarContent>
@@ -76,18 +76,15 @@ export default function DocsPage() {
             <p className="doc-kicker">Overview</p>
             <h2>Virtual labs for investigating physical decisions.</h2>
             <p>
-              Vivacity is developing an experimentation runtime for AI agents,
-              beginning with industrial robotics. The aim is to connect a
-              physical question to a configured scenario, controlled changes,
-              repeatable execution, and evidence that can guide the next trial.
+              Vivacity brings a robotics scenario, controlled changes, trial
+              execution, and measurements into one workspace. Teams can use it
+              to investigate what changes a result and plan the next test.
             </p>
             <div className="doc-callout">
-              <strong>Current scope</strong>
+              <strong>Explore the workspace</strong>
               <p>
-                The live workspace exposes bounded robot tasks with physical
-                settings, recorded trials, measurements, and an execution log.
-                The broader architecture described here is in development; it is
-                not a released general-purpose API.
+                Configure a robot task and physical settings, run trials, and
+                inspect measurements alongside the execution log.
               </p>
             </div>
           </section>
@@ -99,12 +96,10 @@ export default function DocsPage() {
             </h2>
             <p>
               A learned world model estimates how a system might evolve. A
-              physics simulator executes specified dynamics. Our proposed
-              runtime organizes the experiments around those models: which
-              assumptions changed, what ran, what was measured, and which result
-              should inform the next decision. Backend interoperability is a
-              development goal, with semantics that must be validated separately
-              for each tool.
+              physics simulator executes specified dynamics. In either case,
+              an experiment needs a record of which assumptions changed, what
+              ran, what was measured, and which result should inform the next
+              decision.
             </p>
             <div className="doc-equation">
               <span>
@@ -162,8 +157,8 @@ export default function DocsPage() {
               the approach trajectory fixed, vary object mass, and measure
               placement error. A useful action interface must retain units,
               coordinate frames, joint constraints, and controller-specific
-              limits. These are proposed interface requirements, not public SDK
-              guarantees.
+              limits. Those details determine whether two trials can be
+              meaningfully compared.
             </p>
           </section>
           <section id="observations">
@@ -194,70 +189,63 @@ export default function DocsPage() {
             <p className="doc-kicker">Execution</p>
             <h2>Route each transition to the physics it requires.</h2>
             <p>
-              Closed-form dynamics may call for an exact solver. Contact-rich
-              mechanics may require a physics engine. Open environments may
-              benefit from learned rollouts. Private systems may use domain
-              logic. The runtime should preserve a common causal trace while
-              keeping each executor&apos;s evidence intact.
+              A robotics trial begins with a configured scenario and an
+              intervention. The workspace runs the task and shows the resulting
+              measurements and execution events, so the team can inspect what
+              happened before changing the next condition.
             </p>
             <div className="execution-spectrum">
-              <span>EXACT</span>
-              <span>PHYSICS</span>
-              <span>LEARNED</span>
-              <span>CUSTOM</span>
+              <span>SCENARIO</span>
+              <span>CHANGE</span>
+              <span>TRIAL</span>
+              <span>MEASUREMENT</span>
             </div>
-            <p className="doc-fine">
-              No third-party integrations are claimed here. Execution paths are
-              research directions and partnership topics.
-            </p>
           </section>
           <section id="limits">
-            <p className="doc-kicker">Status and limits</p>
+            <p className="doc-kicker">In the workspace</p>
             <h2>What you can explore today.</h2>
             <ul>
               <li>
-                <strong>Robotics workspace</strong>
+                <strong>Configure a task</strong>
                 <span>
-                  A bounded browser demonstration of robot tasks, configurable
-                  conditions, recorded trials, and measurements. Controller
-                  limits are described in the workspace.
+                  Set up a robotics scenario and change the physical conditions
+                  you want to examine.
                 </span>
               </li>
               <li>
-                <strong>In development</strong>
+                <strong>Run and inspect</strong>
                 <span>
-                  A broader agent interface, validated cross-backend
-                  experiments, and systematic evaluation. No public
-                  general-purpose SDK is documented here.
+                  Run trials, inspect measurements, and follow the execution
+                  events behind each result.
                 </span>
               </li>
               <li>
-                <strong>Research objectives</strong>
+                <strong>Compare conditions</strong>
                 <span>
-                  Autonomous diagnosis, informative experiment selection,
-                  hardware calibration, and scientific model discovery. No
-                  published performance gains are claimed.
+                  Use controlled changes to learn which assumptions affect the
+                  behavior you care about.
                 </span>
               </li>
               <li>
-                <strong>Simulation boundary</strong>
+                <strong>Interpret the result</strong>
                 <span>
-                  A successful simulated trial does not establish hardware
-                  performance or certify a robot safe.
+                  Treat a simulated result as evidence about the configured
+                  simulation. Validate decisions against hardware measurements
+                  when moving to a physical robot.
                 </span>
               </li>
             </ul>
             <div className="docs-next">
-              <h3>Building at this boundary?</h3>
+              <h3>Have a robotics task to investigate?</h3>
               <Link
                 prefetch={false}
                 href="/schedule"
                 className="button button-dark"
               >
-                Talk about your experiment <ArrowUpRight />
+                Talk to us <ArrowUpRight />
               </Link>
               <Link prefetch={false} href="/research" className="text-link">
-                Read the research agenda ↗
+                Explore the research ↗
               </Link>
             </div>
           </section>

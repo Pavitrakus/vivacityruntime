@@ -23,8 +23,8 @@ export function ScheduleExperience({ today }: { today: string }) {
   const subject = encodeURIComponent('Vivacity technical conversation');
   const body = encodeURIComponent(
     date
-      ? `Preferred time: ${label} at ${time} IST\n\nWhat we are building:\n\nWhere the current stack stops:\n`
-      : 'What we are building:\n\nWhere the current stack stops:\n',
+      ? `Preferred time: ${label} at ${time} IST\n\nOur robotics task:\n\nWhat we want to test:\n`
+      : 'Our robotics task:\n\nWhat we want to test:\n',
   );
 
   return (

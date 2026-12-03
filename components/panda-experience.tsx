@@ -99,7 +99,7 @@ export function PandaExperience() {
         draggable={false}
         href={demoHref}
         onClick={enter}
-        aria-label="Open the robotics demo by selecting the Franka Panda arm"
+        aria-label="Open the Vivacity workspace by selecting the Franka Panda arm"
         onFocus={() => controller.current?.highlight(true)}
         onBlur={() => controller.current?.highlight(false)}
         onPointerMove={(event) => {
@@ -127,7 +127,7 @@ export function PandaExperience() {
       </a>
       <figcaption className="sr-only">
         Franka Panda. Interactive, authored pick-and-place motion study. Select
-        the arm to open the robotics demo.
+        the arm to open the Vivacity workspace.
       </figcaption>
       {entering &&
         createPortal(

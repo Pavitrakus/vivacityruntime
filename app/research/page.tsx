@@ -63,8 +63,9 @@ export default function ResearchPage() {
         <p>
           An intelligent system should be able to state what it expects,
           identify the assumptions behind that expectation, and choose an
-          experiment that could prove it wrong. We are building toward that
-          capability in physical systems.
+          experiment that could prove it wrong. Vivacity gives teams a place
+          to run controlled trials; our research asks how agents can learn
+          from them.
         </p>
       </section>
       <section className="research-page-grid">
@@ -101,9 +102,9 @@ export default function ResearchPage() {
       <div className="research-agenda-intro">
         <h2>Questions guiding the work</h2>
         <p>
-          The following is a research agenda. Methods and evaluation criteria
-          describe what we intend to investigate; they are not claims of
-          published results.
+          These questions shape how we design experiments, evaluate evidence,
+          and extend the product. Each direction has a method and a test that
+          could show whether it improves the work.
         </p>
         <nav aria-label="Research questions">
           {directions.map((d) => (
@@ -140,21 +141,20 @@ export default function ResearchPage() {
             an honest accounting of failed trials.
           </p>
           <p>
-            The live workspace is an early, bounded robotics demonstration.
-            Autonomous failure diagnosis, hardware calibration, and scientific
-            model discovery remain development and research objectives. We do
-            not claim published benchmarks or general autonomous discovery.
+            The workspace already gives teams a place to configure robotics
+            tasks, run controlled trials, and inspect results. We use that
+            foundation to investigate experiment selection, failure diagnosis,
+            and the gap between simulated behavior and physical measurement.
           </p>
           <Link prefetch={false} href="/docs#limits" className="text-link">
-            Current scope and limits <ArrowUpRight />
+            Explore the product guide <ArrowUpRight />
           </Link>
         </div>
       </section>
       <section className="research-reading">
         <h2>Foundations we learn from</h2>
         <p>
-          External work that informs these questions. These are not Vivacity
-          publications, integrations, or endorsements.
+          Work by other researchers that informs these questions.
         </p>
         <a href="https://arxiv.org/abs/2310.16828">
           <div>
@@ -187,7 +187,7 @@ export default function ResearchPage() {
       <section className="publication-empty">
         <h2>Working on the boundary between models and measurements?</h2>
         <Link prefetch={false} href="/schedule" className="text-link">
-          Talk research with us <ArrowUpRight />
+          Talk to us <ArrowUpRight />
         </Link>
       </section>
       <SiteFooter />

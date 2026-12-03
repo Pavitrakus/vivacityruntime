@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: 'Vivacity',
-  status: 'Robotics preview',
+  status: 'Robotics workspace',
   email: 'help@tryvivacity.com',
   bookingUrl: '' as string,
 };

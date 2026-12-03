@@ -28,7 +28,7 @@ export function LazyPanda() {
       ) : (
         <div
           className="robot-wait"
-          aria-label="Robotics demonstration loads as you approach"
+          aria-label="Interactive robotics arm loads as you approach"
         />
       )}
     </div>
